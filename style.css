@@ -1,0 +1,249 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f1ea;
+    color:#222;
+    line-height:1.6;
+}
+
+header{
+    background:#1c1c1c;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:#d4a373;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#d4a373;
+}
+
+.active{
+    color:#d4a373;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    padding:0 10%;
+}
+
+.hero-text{
+    max-width:600px;
+    color:white;
+}
+
+.hero-text h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.btn{
+    background:#d4a373;
+    color:black;
+    padding:14px 30px;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:white;
+}
+
+.intro{
+    display:flex;
+    gap:50px;
+    padding:80px 10%;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.intro-image img{
+    width:450px;
+    border-radius:20px;
+}
+
+.intro-text{
+    flex:1;
+}
+
+.intro-text h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+    padding:0 10% 80px;
+}
+
+.feature-card,
+.service-box,
+.blog-card,
+.about-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.page-banner{
+    background:#d4a373;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.page-banner h1{
+    font-size:50px;
+    color:white;
+}
+
+.about-content,
+.blog-layout,
+.contact-section{
+    padding:80px 10%;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+    padding:80px 10%;
+}
+
+.blog-layout{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+}
+
+.contact-form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:white;
+}
+
+.contact-form button{
+    background:#1c1c1c;
+    color:white;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#d4a373;
+    color:black;
+}
+
+footer{
+    background:#1c1c1c;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-text h1{
+        font-size:42px;
+    }
+
+    .intro{
+        flex-direction:column;
+    }
+ .intro-image img{
+        width:100%;
+    }
+}
+
+.persona-section{
+    padding:80px 10%;
+}
+
+.persona-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.persona-card{
+    background:white;
+    max-width:800px;
+    margin:auto;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.persona-card h3{
+    color:#d4a373;
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.persona-card p{
+    margin-top:15px;
+}
+
+.persona-card ul{
+    margin-left:20px;
+    margin-top:10px;
+}
